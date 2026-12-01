@@ -41,7 +41,8 @@ Two orthogonal lines cross at a point.
 An important epistemological, cultural and anthropogical question rises. 
 The first statement depends on the way we look at the world and the scale at which we observe phenomena.
 At the particle levels, phenomena as tunneling or the two slit experiment underline how our intuition 
-and our formalization of linear movement are dependent on our everyday experience.
+and our formalization of linear movement are dependent on our everyday experience: in some sense the notion 
+of point particle is related to the abstractions we develop in real analysis.
 
 Statement \ref{st:eq} and \ref{st:lines} depend strongly on our costruction of the structure of the real numbers.
 The two statements are equivalent to the following theorem.
@@ -54,7 +55,30 @@ $f(a)\leq 0 \leq f(b)$; then, there exists $c\in [a,b]$ such that $f(c)=0$.
 Following \cite{Koerner2004}, we will show that this theorem is false if our domain are the rationals.
 Since the rationals are a metric space, they are a topological space and we can define limits and 
 continuity.
-The following example, though, is a counterexample to the theorem above on the rationals.
+
+\begin{definition}
+Let $x_n$ be a sequence in $\mathbb{Q}$, i.e., $x_n: \mathbb{N}\to \mathbb{Q}$; suppose that 
+there exist $L$ such that for all $\epsilon>0$ there exists an $N$ such that for all 
+$n>N$ we have that $|x_n-L|<\epsilon$. We say then that $x_n$ tends to $L$ as $n$ goes to infinity
+and we denote it by
+\[
+\lim_{n\to +\infty} x_n = L.
+\]
+\end{definition}
+
+\begin{definition}
+We say $f:\mathbb{Q}\to \mathbb{Q}$ is continuous at a point $p$ if for all sequences $x_n$ that go
+to $p$ as $n$ goes to infinity we have that
+\[
+\lim_{n\to +\infty} f(x_n) = f(p).
+\]
+\end{definition}
+
+
+
+
+
+The following example, though, is a counterexample to the theorem above when we are dealing with continuous functions on the rationals.
 
 \begin{example}
 Let $f:\mathbb{Q}\to \mathbb{Q}$ such that 
@@ -86,13 +110,26 @@ the education of a mathematician to learn about them.
 
 One of the main objectives of this course is to try to give a pragmatical justification on many
 of the tools of real analysis, trying to explain why they matter in the wider panorama of science
-and not as a collection of formal results.
+and not as a collection of formal results. Please note that the discussion about the use of the real numbers 
+is still open \cite{Gisin2019}. As stated in the cited paper, determinism in classical physics 
+is a direct consequence of the fact that we are using real numbers as a descriptive tool.
 
 \section{Identifying the main property}
+We would like to discuss in this section the main property of real numbers that corresponds to 
+our intuition ``the bycicle hits the wall''.
+
+An important tool of our theory are sequences, we go back to their definition and the definition of limit.
+Since this is a course of real analysis we will only define sequences with values in $\mathbb{R}$
+with the topology induced by the distance $d(x, y) = |x-y|$ and its subsets with the topology 
+induced by the restriction of the distance.
+
+
+
 
 \begin{definition}
-A sequence in a set $X$ is a function that associates to each natural number 
-an element of $X$.
+A sequence in a set $X$ is a function that associates to each natural number an element of $X$, i.e.,
+$a: \mathbb{N}\to X$
+
 \end{definition}
 
 
